@@ -129,8 +129,8 @@ headless = false
 
 ; HTTP basic authentication
 enable = false
-username = "admin"
-password = ""
+username = "truc"
+password = "bidule"
 
 ; Token authentication (URL)
 token = ""
